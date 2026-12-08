@@ -1,8 +1,119 @@
-/*
+.tg-group {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 12px 14px;
+  margin: 8px 0;
+  background: var(--background-secondary);
+}
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
+.tg-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
 
-If your plugin does not need CSS, delete this file.
+.tg-title {
+  font-weight: var(--font-semibold);
+}
 
-*/
+.tg-count {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.tg-bar {
+  position: relative;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--background-modifier-border);
+  overflow: hidden;
+  flex: none;
+}
+
+.tg-fill {
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: var(--interactive-accent);
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.tg-bar.is-complete .tg-fill {
+  background: var(--color-green);
+}
+
+.tg-tasks {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tg-task {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.tg-task input[type="checkbox"] {
+  margin-top: 4px;
+  flex: none;
+}
+
+.tg-task.is-done .tg-text {
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+
+.tg-refs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.tg-ref {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tg-ref .tg-bar {
+  width: 120px;
+}
+
+.tg-ref-title {
+  cursor: pointer;
+  color: var(--text-normal);
+  text-decoration: none;
+}
+
+.tg-ref-title:hover {
+  color: var(--interactive-accent);
+}
+
+.tg-ref-count {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  font-variant-numeric: tabular-nums;
+}
+
+.tg-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  vertical-align: middle;
+}
+
+.tg-inline .tg-bar {
+  width: 64px;
+  height: 6px;
+}
+
+.tg-missing {
+  color: var(--text-error);
+}

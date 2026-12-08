@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "taskgroup-progress",
+	"name": "Taskgroup progress",
 	"version": "1.0.0",
-	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+  	"minAppVersion": "1.5.0",
+	"description": "Group your tasks and watch your progress.",
+	"author": "Dobya",
+	"authorUrl": "https://github.com/Dobya11",
 	"isDesktopOnly": false
 }
