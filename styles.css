@@ -1,9 +1,21 @@
 .tg-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.tg-group.is-cards {
+  padding: 12px 14px;
   border: 1px solid var(--background-modifier-border);
   border-radius: var(--radius-m);
-  padding: 12px 14px;
-  margin: 8px 0;
   background: var(--background-secondary);
+}
+
+.tg-group.is-plain {
+  padding: 0;
+  border: none;
+  background: transparent;
 }
 
 .tg-head {
@@ -11,7 +23,6 @@
   justify-content: space-between;
   align-items: baseline;
   gap: 8px;
-  margin-bottom: 8px;
 }
 
 .tg-title {
@@ -55,18 +66,64 @@
 
 .tg-task {
   display: flex;
+  flex-direction: column;
+}
+
+.tg-row {
+  display: flex;
   align-items: flex-start;
   gap: 8px;
 }
 
-.tg-task input[type="checkbox"] {
+.tg-row input[type="checkbox"] {
   margin-top: 4px;
   flex: none;
 }
 
-.tg-task.is-done .tg-text {
+.tg-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.tg-text p {
+  margin: 0;
+}
+
+.tg-task.is-done > .tg-row .tg-text {
   color: var(--text-faint);
   text-decoration: line-through;
+}
+
+.tg-children {
+  margin-left: 1.4em;
+  padding-left: 0.6em;
+  border-left: 1px solid var(--background-modifier-border);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tg-add {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 2px 8px;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px dashed var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  cursor: pointer;
+}
+
+.tg-add:hover {
+  color: var(--text-normal);
+  border-color: var(--text-muted);
+}
+
+.tg-add-input {
+  width: 100%;
+  margin-bottom: 12px;
 }
 
 .tg-refs {
@@ -84,12 +141,16 @@
 
 .tg-ref .tg-bar {
   width: 120px;
+  flex: none;
 }
 
 .tg-ref-title {
   cursor: pointer;
   color: var(--text-normal);
   text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .tg-ref-title:hover {
@@ -100,6 +161,7 @@
   color: var(--text-muted);
   font-size: var(--font-ui-smaller);
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .tg-inline {
@@ -107,6 +169,10 @@
   align-items: center;
   gap: 6px;
   vertical-align: middle;
+}
+
+.tg-inline .tg-ref {
+  display: inline-flex;
 }
 
 .tg-inline .tg-bar {

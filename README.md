@@ -2,7 +2,28 @@
 
 Group your tasks and track your progress directly in Obsidian.
 
-## Creating a task group
+## Installation
+
+## From Obsidian Community Plugins
+
+- Open Settings in Obsidian.
+- Navigate to Community plugins.
+- Make sure Restricted mode is disabled.
+- Click Browse and search for Taskgroup Progress.
+- Select the plugin and click Install.
+- Once installed, click Enable.
+
+### Manual installation
+
+- Download main.js, manifest.json, and styles.css from the latest GitHub Release.
+- Create a folder named taskgroup-progress inside your vault's .obsidian/plugins/ directory.
+- Place all three files inside that folder.
+- Restart Obsidian or reload plugins.
+- Open Settings > Community plugins and enable Taskgroup Progress.
+
+## Usage
+
+### Creating a task group
 
 Create a code block with the `taskgroup` language:
 
@@ -14,7 +35,7 @@ Create a code block with the `taskgroup` language:
 ```
 ````
 
-### Adding a title and ID
+#### Adding a title and ID
 
 You can optionally specify a custom title and a unique ID for your task group:
 
@@ -30,27 +51,27 @@ title: My Tasks
 - `id` — a unique identifier for the task group.
 - `title` — a custom title displayed for the group.
 
-## Referencing task groups
+### Referencing task groups
 
 Use the `taskgroup-ref` code block to reference existing task groups.
 
-### Reference all task groups
+#### Reference all task groups
 
 Use `*` to reference all task groups:
 
-````markdown
+````md
 ```taskgroup-ref
 *
 ```
 ````
 
-### Reference specific task groups
+#### Reference specific task groups
 
 Specify the IDs of the task groups you want to reference:
 
-````markdown
+````md
 ```taskgroup-ref
 my-task-group
-unique-id-2
+unique-id
 ```
 ````
